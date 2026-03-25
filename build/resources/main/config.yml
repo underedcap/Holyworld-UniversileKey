@@ -1,0 +1,7 @@
+#//            if (haskey = meta.getPersistentDataContainer().has(key, PersistentDataType.BYTE)) {
+#interact.setCancelled(true);
+#interact.getPlayer().sendMessage(ChatColor.RED + "Нужен уникальный ключ!");
+#return;
+#if (interact.getPlayer().getInventory().getItemInMainHand().hasItemMeta() != meta.getPersistentDataContainer(key, PersistentDataType.BYTE)) {
+#interact.setCancelled(true);
+#}

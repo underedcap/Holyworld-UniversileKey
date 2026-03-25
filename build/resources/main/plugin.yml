@@ -1,0 +1,20 @@
+name: UnuversileKey
+version: 1.0
+main: ru.drugaddict.UniversalKey
+api-version: '1.16'
+author: drugaddict
+
+commands:
+  keygive:
+    description: Give universal key
+    aliases:
+      - kg
+    permission: keygive.use
+    permission-message: "§cУ вас нет прав на эту команду"
+
+  shulkergive:
+    description: Give Custom skulker loot for a key
+    aliases:
+      - sg
+    permission: SkulkerGen.sg
+    permission-message: Нет прав
